@@ -93,7 +93,7 @@ main {
     background-color: #2b2e38;
     color: #ff7516;
     border-radius: 10px;
-    width: 55%;
+    width: fit-content;
     font-size: 0.9rem;
     padding: 8px;
 }
